@@ -130,7 +130,7 @@ class Trimmomatic(Utility.BaseTool):
                          f" MINLEN:{trimmomatic_minlen}"
                          f" {trimmomatic_options}"
                          f" &> {logfile2} &&"
-                         f" gzip -f {logfile} &&")
+                         f" gzip -f {logfile}")
 
         else:
             statement = (f"java -Xmx5g -jar {trimmomatic_jar_path} SE"
